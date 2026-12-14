@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hussein Said | IT Specialist</title>
+<meta name="description" content="Hussein Said, IT Specialist in Beirut. Systems administration, IT support and automation: Microsoft 365, Google Workspace, DNS, Docker and API integrations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* One narrow column like a formal CV: serif name, sans body, hairline section rules */
+:root {
+  --bg: #fbfbfa; --fg: #1c1c1c; --muted: #4f4f4d; --line: #dcdcd8; --accent: #1d3f6e;
+  --display: "Source Serif 4", Georgia, serif; --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root {
+  --bg: #141414; --fg: #e8e8e6; --muted: #b0b0ad; --line: #2e2e2c; --accent: #8fb3e6; color-scheme: dark } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.65 var(--body); }
+.wrap { max-width: 760px; margin: 0 auto; padding: 56px 16px 64px; display: grid; gap: 40px; }
+header { display: grid; grid-template-columns: 112px 1fr; gap: 6px 24px; align-items: center; }
+header > div { display: grid; gap: 6px; min-width: 0; }
+.photo { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; border: 1px solid var(--line); }
+@media (max-width: 520px) { header { grid-template-columns: 1fr; } .photo { width: 96px; height: 96px; } }
+h1 { font: 600 clamp(32px, 6vw, 42px)/1.1 var(--display); margin: 0; }
+.role { font-size: 17px; color: var(--muted); }
+.contact { font-size: 14px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 16px; }
+h2 { font: 600 12px var(--body); text-transform: uppercase; letter-spacing: .12em; color: var(--accent);
+  margin: 0 0 14px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+p, ul { margin: 0; }
+ul { padding-left: 18px; color: var(--muted); }
+.items { display: grid; gap: 22px; }
+.item { display: grid; gap: 4px; min-width: 0; }
+.row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 16px; }
+strong { font-weight: 600; }
+.when, .org, .stack { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+.item p { color: var(--muted); }
+.skills { display: grid; grid-template-columns: 190px 1fr; gap: 8px 16px; margin: 0; }
+.skills dt { font-weight: 600; }
+.skills dd { margin: 0; color: var(--muted); min-width: 0; }
+@media (max-width: 520px) { .skills { grid-template-columns: 1fr; gap: 2px; } .skills dd { margin-bottom: 8px; } }
+a { color: var(--accent); }
+footer { font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="photo" src="https://github.com/hussein-said-it.png?size=224" alt="Hussein Said">
+    <div>
+      <h1>Hussein Said</h1>
+      <div class="role">IT Specialist · Systems Administration &amp; Support</div>
+      <div class="contact">
+        <span>Beirut, Lebanon</span>
+        <a href="mailto:HusseinS4id@gmail.com">HusseinS4id@gmail.com</a>
+        <a href="https://www.linkedin.com/in/hussein-said-lb" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/hussein-said-it" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <h2>Profile</h2>
+    <p>IT Specialist with 5 years of experience in systems administration and end-user support, including remote roles for US and German companies. I manage Microsoft 365, Google Workspace, DNS and web hosting, support staff day to day, and build automations and API integrations that take manual work off the team. Open to remote roles and roles in Lebanon.</p>
+  </section>
+
+  <section>
+    <h2>Selected projects</h2>
+    <div class="items">
+      <div class="item">
+        <strong>Brixen AI</strong>
+        <p>Multi-tenant SaaS CRM for mortgage teams with business texting, a power dialer and Stripe subscription billing. Built as sole developer across database, backend, frontend and integrations.</p>
+        <span class="stack">SaaS · Multi-tenant · Stripe · Telephony APIs · <a href="https://brixen.ai" target="_blank" rel="noopener">brixen.ai</a></span>
+      </div>
+      <div class="item">
+        <strong>Bulk SMS platform</strong>
+        <p>Messaging backend on the Telnyx API for high-volume business texting, including A2P 10DLC carrier registration. Also works with Twilio and Bandwidth.</p>
+        <span class="stack">Telnyx · Twilio · Bandwidth · Carrier compliance</span>
+      </div>
+      <div class="item">
+        <strong>AI lead follow-up workflow</strong>
+        <p>AI drafts SMS and email replies to insurance leads and adds them to the sales pipeline. A person approves every message before it is sent.</p>
+        <span class="stack">AI agents · SMS · Email · Human approval</span>
+      </div>
+      <div class="item">
+        <strong>Slack task agent</strong>
+        <p>Cloud agent that finds tasks assigned in Slack, reads the attached files and sends a short briefing for each one.</p>
+        <span class="stack">AI agents · Slack · Scheduling</span>
+      </div>
+      <div class="item">
+        <strong>Insurance quoting tool</strong>
+        <p>Internal intake and quote preparation for commercial insurance, with client forms in Microsoft Forms.</p>
+        <span class="stack">Internal tooling · Microsoft Forms · SharePoint</span>
+      </div>
+      <div class="item">
+        <strong>SEO and AI-search (AEO) automation</strong>
+        <p>Scheduled AI agents that audit company sites for search and AI-search visibility and draft fixes for review.</p>
+        <span class="stack">AI agents · SEO · Google Search Console</span>
+      </div>
+      <div class="item">
+        <strong>AI CCTV monitoring</strong>
+        <p>Self-hosted Frigate object detection on Docker with automated alerts and secure remote access.</p>
+        <span class="stack">Docker · Frigate · ZeroTier</span>
+      </div>
+      <div class="item">
+        <strong>Company websites</strong>
+        <p>WordPress and Webflow sites for mortgage and insurance brands, including online client application forms.</p>
+        <span class="stack">WordPress · Webflow · DNS · Hosting</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="items">
+      <div class="item">
+        <div class="row"><strong>IT Specialist · Texans Capital</strong><span class="when">2023 – Present</span></div>
+        <div class="org">Champions Mortgage, WoodCrest Mortgage, Bellford Capital · USA (Remote)</div>
+        <ul>
+          <li>Administer Microsoft 365, SharePoint and Google Workspace: accounts, mailboxes, licensing, MFA and onboarding</li>
+          <li>Provide day-to-day remote support to staff for accounts, email, devices and business applications</li>
+          <li>Manage domains, DNS, hosting, backups and restores for all company websites</li>
+          <li>Build internal tools, API integrations and AI automations that replace manual work</li>
+          <li>Deploy self-hosted services in Docker with secure remote access over Tailscale and ZeroTier</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="row"><strong>IT Administrator · Elinext</strong><span class="when">2021 – 2023</span></div>
+        <div class="org">Germany (Remote)</div>
+        <ul>
+          <li>Administered user accounts, workstations and business applications company-wide</li>
+          <li>Managed data backup, recovery and migration for new and rebuilt systems</li>
+          <li>Resolved escalated hardware and software incidents and documented the fixes</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="row"><strong>IT Technician · BIT</strong><span class="when">2021 – 2023</span></div>
+        <div class="org">Lebanon</div>
+        <ul>
+          <li>Installed and configured Windows systems, drivers and business software for corporate clients</li>
+          <li>Diagnosed and repaired hardware and software faults</li>
+          <li>Set up and maintained office networks and shared devices</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>IT support</dt><dd>Windows, hardware and software troubleshooting, remote support, user onboarding and offboarding, documentation</dd>
+      <dt>Microsoft 365 &amp; identity</dt><dd>Exchange Online mailboxes, SharePoint, OneDrive, Microsoft Forms, Entra ID users, licensing, MFA</dd>
+      <dt>Google Workspace</dt><dd>User and domain administration, Google Business Profile, Search Console</dd>
+      <dt>Infrastructure</dt><dd>Domains and DNS, cPanel hosting, backup and recovery, Docker, Tailscale, ZeroTier, office networks, IP phone systems</dd>
+      <dt>Automation &amp; integration</dt><dd>REST APIs and webhooks (Telnyx, Twilio, Stripe), AI agents, Slack, A2P 10DLC registration</dd>
+      <dt>Web &amp; business platforms</dt><dd>WordPress, Webflow, technical SEO, Salesforce, LendingPad, Bonzo</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="row"><strong>Bachelor's Degree in Computer Engineering</strong><span class="when">2023</span></div>
+    <div class="org">Beirut Arab University · Lebanon</div>
+  </section>
+
+  <section>
+    <h2>Languages</h2>
+    <p>Arabic (native) · English (fluent)</p>
+  </section>
+
+  <footer>Hussein Said · IT Specialist · Beirut, Lebanon</footer>
+</div>
+</body>
+</html>
